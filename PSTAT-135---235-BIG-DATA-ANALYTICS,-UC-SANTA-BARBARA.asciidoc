@@ -1,1 +1,11 @@
-Welcome to the UCSB_BigDataAnalytics wiki!
+PROPOSED OUTLINE FOR COLLABORATING ON GROUP FINAL PROJECTS:
+
+TO DO ITEMS:
+1. Finalize scaling of features (AT)
+2. Add a classifier to the pipeline (AB)
+
+LATEST CODE VERSIONS:
+Data preprocessing: 
+`
+data_preprocessing_v2.ipynb
+`
