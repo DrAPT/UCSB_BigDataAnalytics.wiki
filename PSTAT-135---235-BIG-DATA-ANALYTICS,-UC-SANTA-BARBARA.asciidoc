@@ -6,9 +6,12 @@ TO DO ITEMS:
 
 2. Add a classifier to the pipeline (AB)  
 
-BLOCKERS:  
-B1. cannot upload dataset, too large.
-B1. steps toward resolution: AB emailed professor 2/5/2019, waiting for feedback
+BLOCKERS:   
+
+B1. cannot upload dataset, too large.  
+
+B1. steps toward resolution: AB emailed professor 2/5/2019, waiting for feedback  
+
 
 LATEST CODE VERSIONS:  
 
