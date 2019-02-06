@@ -1,19 +1,19 @@
 PROPOSED OUTLINE FOR COLLABORATING ON GROUP FINAL PROJECTS:
 
-TO DO ITEMS:  
+**TO DO ITEMS:**  
 
 1. Finalize scaling of features (AT)  
 
 2. Add a classifier to the pipeline (AB)  
 
-BLOCKERS:   
+**BLOCKERS:**   
 
 B1. cannot upload dataset, too large.  
 
 B1. steps toward resolution: AB emailed professor 2/5/2019, waiting for feedback  
 
 
-LATEST CODE VERSIONS:  
+**LATEST CODE VERSIONS:**  
 
 Data preprocessing:  
 
